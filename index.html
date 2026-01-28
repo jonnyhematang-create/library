@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Perpustakaan SMAK 6 PENABUR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Perpustakaan SMAK 6 PENABUR</h1>
+
+<div class="form-container">
+    <h2>Tambah Buku FlipHTML5</h2>
+    <div class="form-row">
+        <input type="text" id="judul" placeholder="Judul Buku">
+        <input type="text" id="pengarang" placeholder="Pengarang">
+    </div>
+
+    <div class="form-row">
+        <select id="kategori">
+            <option value="" disabled selected>Pilih Kategori Dewey</option>
+            <option value="000">000 – Karya Umum</option>
+            <option value="100">100 – Filsafat & Psikologi</option>
+            <option value="200">200 – Agama</option>
+            <option value="300">300 – Ilmu Sosial</option>
+            <option value="400">400 – Bahasa</option>
+            <option value="500">500 – Sains</option>
+            <option value="600">600 – Teknologi</option>
+            <option value="700">700 – Seni & Rekreasi</option>
+            <option value="800">800 – Sastra</option>
+            <option value="900">900 – Sejarah & Geografi</option>
+        </select>
+
+        <input type="text" id="link" placeholder="Link FlipHTML5">
+        <button onclick="tambahBuku()">Tambah Buku</button>
+    </div>
+</div>
+
+<h2>Filter Berdasarkan Kategori Dewey</h2>
+<div class="filter-container">
+    <button onclick="filterKategori('all')">Semua</button>
+    <button onclick="filterKategori('000')">000</button>
+<button onclick="filterKategori('100')">100</button>
+<button onclick="filterKategori('200')">200</button>
+<button onclick="filterKategori('300')">300</button>
+<button onclick="filterKategori('400')">400</button>
+<button onclick="filterKategori('500')">500</button>
+<button onclick="filterKategori('600')">600</button>
+<button onclick="filterKategori('700')">700</button>
+<button onclick="filterKategori('800')">800</button>
+<button onclick="filterKategori('900')">900</button>
+</div>
+
+<div id="listBuku"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
